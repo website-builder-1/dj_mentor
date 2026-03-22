@@ -1,0 +1,36 @@
+#!/bin/sh
+# commit-msg hook — validates commit message quality
+# Installed automatically via: npm install (sets core.hooksPath)
+# Manual install: git config core.hooksPath .githooks
+
+MSG=$(cat "$1")
+LEN=${#MSG}
+MIN_LEN=160
+
+# Hard gate: minimum length
+if [ "$LEN" -lt "$MIN_LEN" ]; then
+  echo ""
+  echo "ERROR: Commit message is ${LEN} characters (minimum ${MIN_LEN})."
+  echo ""
+  echo "Add a descriptive body after a blank line. Example:"
+  echo ""
+  echo "  Fix crossfader curve interpolation for scratch mode"
+  echo ""
+  echo "  The cubic bezier curve was using the wrong control points, causing"
+  echo "  the crossfader to jump at the midpoint during scratch transitions."
+  echo "  Updated to match the Pioneer DDJ-FLX2 hardware curve profile."
+  echo ""
+  echo "  Co-authored-by: Claude <noreply@anthropic.com>"
+  echo ""
+  exit 1
+fi
+
+# Soft warning: AI attribution
+if ! echo "$MSG" | grep -qiE '(co-authored-by:.*(claude|codex|copilot|chatgpt)|@claude|@codex|@copilot|generated with|assisted by)'; then
+  echo ""
+  echo "WARNING: No AI attribution detected in commit message."
+  echo "If this commit was AI-assisted, please add:"
+  echo "  Co-authored-by: Claude <noreply@anthropic.com>"
+  echo ""
+  # Warning only — does not block the commit
+fi

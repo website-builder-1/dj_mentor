@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <title>DJ Mentor</title>
+    <meta name="description" content="A desktop DJ practice app with live mixing, controller support, and session review." />
+    <meta name="author" content="DJ Mentor" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self' 'unsafe-inline' 'unsafe-eval';
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+        font-src 'self' https://fonts.gstatic.com data:;
+        img-src 'self' data: blob: https:;
+        media-src 'self' blob: data: file:;
+        connect-src 'self' ws://localhost:* http://localhost:* http://127.0.0.1:* https://api.openai.com https://api-inference.huggingface.co https://huggingface.co;
+        worker-src 'self' blob:;
+      "
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/marketing/session-view.webp" />
+    <meta property="og:title" content="DJ Mentor" />
+    <meta property="og:description" content="A desktop DJ practice app with live mixing, controller support, and session review." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/marketing/session-view.webp" />
+    <meta name="twitter:title" content="DJ Mentor" />
+    <meta name="twitter:description" content="A desktop DJ practice app with live mixing, controller support, and session review." />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

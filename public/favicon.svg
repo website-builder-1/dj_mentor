@@ -1,0 +1,40 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dj-gradient" x1="48" y1="208" x2="208" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="0.45" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="dj-gradient-b" x1="64" y1="192" x2="220" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="0.55" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 128) rotate(90) scale(128)">
+      <stop stop-color="#2D3238"/>
+      <stop offset="1" stop-color="#1B1F25"/>
+    </radialGradient>
+    <filter id="glow" x="28" y="24" width="200" height="208" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <g filter="url(#glow)" opacity="0.32">
+    <path d="M54 118C54 74.922 88.922 40 132 40C175.078 40 210 74.922 210 118" stroke="url(#dj-gradient-b)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M72 118C72 84.863 98.863 58 132 58C165.137 58 192 84.863 192 118" stroke="url(#dj-gradient)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M104 92V176" stroke="url(#dj-gradient)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M104 92L132 120L160 92V176" stroke="url(#dj-gradient-b)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 124C54.954 124 46 132.954 46 144V172C46 183.046 54.954 192 66 192H74V124H66Z" stroke="url(#dj-gradient)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M198 124C209.046 124 218 132.954 218 144V172C218 183.046 209.046 192 198 192H190V124H198Z" stroke="url(#dj-gradient-b)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <path d="M54 118C54 74.922 88.922 40 132 40C175.078 40 210 74.922 210 118" stroke="url(#dj-gradient-b)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M72 118C72 84.863 98.863 58 132 58C165.137 58 192 84.863 192 118" stroke="url(#dj-gradient)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M104 92V176" stroke="url(#dj-gradient)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M104 92L132 120L160 92V176" stroke="url(#dj-gradient-b)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 124C54.954 124 46 132.954 46 144V172C46 183.046 54.954 192 66 192H74V124H66Z" stroke="url(#dj-gradient)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M198 124C209.046 124 218 132.954 218 144V172C218 183.046 209.046 192 198 192H190V124H198Z" stroke="url(#dj-gradient-b)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
